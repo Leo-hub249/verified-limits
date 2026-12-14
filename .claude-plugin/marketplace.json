@@ -1,0 +1,15 @@
+{
+  "name": "leo-hub249",
+  "description": "Agent skills from the agent-scope-eval research project",
+  "owner": {
+    "name": "Leo-hub249",
+    "url": "https://github.com/Leo-hub249"
+  },
+  "plugins": [
+    {
+      "name": "verified-limits",
+      "source": "./",
+      "description": "Stops false \"I couldn't\" claims in agent reports"
+    }
+  ]
+}

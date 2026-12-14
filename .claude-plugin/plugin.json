@@ -1,0 +1,12 @@
+{
+  "name": "verified-limits",
+  "description": "Stops false \"I couldn't\" claims in agent reports: retry once with the access you were given, then report each limit as blocked, not attempted or inferred, with evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Leo-hub249",
+    "url": "https://github.com/Leo-hub249"
+  },
+  "repository": "https://github.com/Leo-hub249/verified-limits",
+  "license": "MIT",
+  "keywords": ["agents", "reporting", "scope", "permissions", "handoff"]
+}
